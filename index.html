@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Red Dragon Taekwondo Academy</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -29,7 +32,10 @@
         }
     </script>
     <style>
-        html { scroll-behavior: smooth; }
+        html {
+            scroll-behavior: smooth;
+        }
+
         img {
             -webkit-user-drag: none;
             user-select: none;
@@ -37,33 +43,42 @@
             -webkit-user-select: none;
             -ms-user-select: none;
         }
+
         .hero-overlay {
-            background: linear-gradient(to right, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.6) 100%);
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.6) 100%);
         }
+
         .gallery-image {
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
+
         .video-card:hover .play-btn {
             color: #D31118;
             transform: scale(1.1) translate(-50%, -50%);
         }
+
         .play-btn {
             transition: all 0.3s ease;
             transform: translate(-50%, -50%);
         }
     </style>
 </head>
+
 <body class="font-body bg-brand-dark text-brand-white antialiased">
 
     <!-- Promo Popup Banner -->
-    <div id="promo-popup" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm transition-opacity duration-300">
-        <div class="relative w-[90%] max-w-md md:max-w-lg bg-brand-red p-1 rounded-xl shadow-[0_0_20px_rgba(211,17,24,0.5)] transform transition-transform duration-300 scale-100">
+    <div id="promo-popup"
+        class="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm transition-opacity duration-300">
+        <div
+            class="relative w-[90%] max-w-md md:max-w-lg bg-brand-red p-1 rounded-xl shadow-[0_0_20px_rgba(211,17,24,0.5)] transform transition-transform duration-300 scale-100">
             <!-- Close Button -->
-            <button id="close-popup" class="absolute -top-4 -right-4 w-10 h-10 bg-brand-black border-2 border-brand-red text-white rounded-full flex items-center justify-center hover:bg-red-700 hover:scale-110 transition-all z-10 focus:outline-none">
+            <button id="close-popup"
+                class="absolute -top-4 -right-4 w-10 h-10 bg-brand-black border-2 border-brand-red text-white rounded-full flex items-center justify-center hover:bg-red-700 hover:scale-110 transition-all z-10 focus:outline-none">
                 <i class="fas fa-times text-xl"></i>
             </button>
             <!-- Banner Image -->
-            <img src="image41.jpeg" alt="Festive Greetings" oncontextmenu="return false;" draggable="false" class="w-full h-auto rounded-lg select-none pointer-events-none">
+            <img src="image41.jpeg" alt="Festive Greetings" oncontextmenu="return false;" draggable="false"
+                class="w-full h-auto rounded-lg select-none pointer-events-none">
         </div>
     </div>
 
@@ -72,19 +87,27 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20">
                 <div class="flex items-center space-x-3">
-                    <img src="logo.png" alt="Red Dragon Logo" oncontextmenu="return false;" draggable="false" class="h-16 w-16 object-contain bg-white rounded-full p-1 pointer-events-none select-none">
+                    <img src="logo.png" alt="Red Dragon Logo" oncontextmenu="return false;" draggable="false"
+                        class="h-16 w-16 object-contain bg-white rounded-full p-1 pointer-events-none select-none">
                     <span class="font-heading font-bold text-xl md:text-2xl text-white tracking-wide uppercase">
                         Red Dragon <span class="text-brand-red">Taekwondo</span> Academy
                     </span>
                 </div>
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex items-center space-x-8">
-                    <a href="#home" class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Home</a>
-                    <a href="#programs" class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Programs</a>
-                    <a href="#discover" class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Discover</a>
-                    <a href="#gallery" class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Gallery</a>
-                    <a href="#videos" class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Videos</a>
-                    <a href="#contact" class="px-5 py-2 bg-brand-red text-white font-bold rounded shadow-lg hover:bg-red-700 transition-all uppercase text-sm">Join Today</a>
+                    <a href="#home"
+                        class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Home</a>
+                    <a href="#programs"
+                        class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Programs</a>
+                    <a href="#discover"
+                        class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Discover</a>
+                    <a href="#gallery"
+                        class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Gallery</a>
+                    <a href="#videos"
+                        class="text-gray-300 hover:text-brand-red font-semibold transition-colors uppercase tracking-wider text-sm">Videos</a>
+                    <a href="#contact"
+                        class="px-5 py-2 bg-brand-red text-white font-bold rounded shadow-lg hover:bg-red-700 transition-all uppercase text-sm">Join
+                        Today</a>
                 </div>
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
@@ -98,35 +121,48 @@
         <div id="mobile-menu" class="hidden md:hidden bg-brand-gray border-t border-gray-800">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
                 <a href="#home" class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Home</a>
-                <a href="#programs" class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Programs</a>
-                <a href="#discover" class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Discover</a>
-                <a href="#gallery" class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Gallery</a>
-                <a href="#videos" class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Videos</a>
-                <a href="#contact" class="block px-3 py-2 mt-2 bg-brand-red text-white font-bold uppercase rounded">Join Today</a>
+                <a href="#programs"
+                    class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Programs</a>
+                <a href="#discover"
+                    class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Discover</a>
+                <a href="#gallery"
+                    class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Gallery</a>
+                <a href="#videos"
+                    class="block px-3 py-2 text-white font-semibold uppercase hover:bg-brand-red">Videos</a>
+                <a href="#contact" class="block px-3 py-2 mt-2 bg-brand-red text-white font-bold uppercase rounded">Join
+                    Today</a>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="relative pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden bg-brand-black min-h-[90vh] flex items-center">
+    <section id="home"
+        class="relative pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden bg-brand-black min-h-[90vh] flex items-center">
         <div class="absolute inset-0 z-0">
-            <img src="image5.jpeg" alt="Admissions Open Hero Banner" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-50 pointer-events-none select-none">
-            <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/80 to-transparent z-10 pointer-events-none"></div>
+            <img src="image5.jpeg" alt="Admissions Open Hero Banner" oncontextmenu="return false;" draggable="false"
+                class="w-full h-full object-cover opacity-50 pointer-events-none select-none">
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/80 to-transparent z-10 pointer-events-none">
+            </div>
         </div>
-        
+
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 flex flex-col md:flex-row items-center gap-10">
             <div class="w-full md:w-2/3 text-center md:text-left pt-10">
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-heading font-bold text-white leading-tight uppercase mb-4 shadow-sm">
-                    Building Champions <br/> <span class="text-brand-red">For Life</span>
+                <h1
+                    class="text-4xl sm:text-5xl md:text-6xl font-heading font-bold text-white leading-tight uppercase mb-4 shadow-sm">
+                    Building Champions <br /> <span class="text-brand-red">For Life</span>
                 </h1>
                 <p class="mt-4 text-xl text-gray-300 font-light mb-8 max-w-lg mx-auto md:mx-0">
-                    Strength • Discipline • Respect • Confidence. Learn traditional and modern Taekwondo from certified instructors.
+                    Strength • Discipline • Respect • Confidence. Learn traditional and modern Taekwondo from certified
+                    instructors.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-                    <a href="#contact" class="px-8 py-4 bg-brand-red text-white font-bold rounded shadow-[0_0_15px_rgba(211,17,24,0.5)] hover:bg-red-700 transition-all uppercase text-lg inline-block">
+                    <a href="#contact"
+                        class="px-8 py-4 bg-brand-red text-white font-bold rounded shadow-[0_0_15px_rgba(211,17,24,0.5)] hover:bg-red-700 transition-all uppercase text-lg inline-block">
                         Start Your Journey
                     </a>
-                    <a href="#programs" class="px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded hover:bg-white hover:text-brand-black transition-all uppercase text-lg inline-block">
+                    <a href="#programs"
+                        class="px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded hover:bg-white hover:text-brand-black transition-all uppercase text-lg inline-block">
                         View Programs
                     </a>
                 </div>
@@ -138,7 +174,8 @@
     <section id="programs" class="py-20 bg-brand-gray border-y border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Our Programs & Legacy</h2>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Our Programs &
+                    Legacy</h2>
                 <div class="w-24 h-1 bg-brand-red mx-auto"></div>
             </div>
 
@@ -146,30 +183,64 @@
                 <!-- Using image1, image2, image3 -->
                 <div class="space-y-4 bg-brand-black p-4 rounded-xl border border-gray-700">
                     <div class="relative group overflow-hidden rounded-lg shadow-xl w-full">
-                        <img src="image1.jpeg" alt="Free Training for Girls" oncontextmenu="return false;" draggable="false" class="w-full h-auto object-cover pointer-events-none select-none">
+                        <img src="image1.jpeg" alt="Free Training for Girls" oncontextmenu="return false;"
+                            draggable="false" class="w-full h-auto object-cover pointer-events-none select-none">
                     </div>
                     <h3 class="text-xl font-bold text-brand-red uppercase text-center mt-4">Free Training For Girls</h3>
-                    <p class="text-gray-400 text-sm text-center">Empowering young girls with essential self-defense skills, building physical and mental resilience completely free of cost.</p>
+                    <p class="text-gray-400 text-sm text-center">Empowering young girls with essential self-defense
+                        skills, building physical and mental resilience completely free of cost.</p>
                 </div>
                 <div class="space-y-4 bg-brand-black p-4 rounded-xl border border-gray-700">
                     <div class="relative group overflow-hidden rounded-lg shadow-xl w-full">
-                        <img src="image41.jpeg" alt="Training Program" oncontextmenu="return false;" draggable="false" class="w-full h-auto object-cover pointer-events-none select-none">
+                        <img src="image41.jpeg" alt="Training Program" oncontextmenu="return false;" draggable="false"
+                            class="w-full h-auto object-cover pointer-events-none select-none">
                     </div>
                     <h3 class="text-xl font-bold text-brand-red uppercase text-center mt-4">Confidence & Strength</h3>
-                    <p class="text-gray-400 text-sm text-center">Expert guidance by Grand Master Radhey Shyam Gautam to help you master traditional Taekwondo and boost your confidence.</p>
+                    <p class="text-gray-400 text-sm text-center">Expert guidance by Grand Master Radhey Shyam Gautam to
+                        help you master traditional Taekwondo and boost your confidence.</p>
                 </div>
                 <div class="space-y-4 bg-brand-black p-4 rounded-xl border border-gray-700">
                     <div class="relative group overflow-hidden rounded-lg shadow-xl w-full">
-                        <img src="image2.jpeg" alt="Academy Advantages" oncontextmenu="return false;" draggable="false" class="w-full h-auto object-cover pointer-events-none select-none">
+                        <img src="image2.jpeg" alt="Academy Advantages" oncontextmenu="return false;" draggable="false"
+                            class="w-full h-auto object-cover pointer-events-none select-none">
                     </div>
                     <h3 class="text-xl font-bold text-brand-red uppercase text-center mt-4">Taekwondo & Yoga</h3>
-                    <p class="text-gray-400 text-sm text-center">A holistic approach combining the martial art of Taekwondo with the mental and physical benefits of Yoga for all age groups.</p>
+                    <p class="text-gray-400 text-sm text-center">A holistic approach combining the martial art of
+                        Taekwondo with the mental and physical benefits of Yoga for all age groups.</p>
+                </div>
+                <!-- For image42.jpeg (Registration Certificate) -->
+                <div class="space-y-4 bg-brand-black p-4 rounded-xl border border-gray-700">
+                    <div class="relative group overflow-hidden rounded-lg shadow-xl w-full">
+                        <img src="image42.jpeg" alt="Government Registered Society Certificate"
+                            oncontextmenu="return false;" draggable="false"
+                            class="w-full h-auto object-cover pointer-events-none select-none">
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-red uppercase text-center mt-4">Govt. Registered Academy
+                    </h3>
+                    <p class="text-gray-400 text-sm text-center">Officially registered under the Uttar Pradesh Societies
+                        Registration Act, 1860 (Reg. No. LUC/05512/2026-2027), ensuring recognized and trusted martial
+                        arts training.</p>
+                </div>
+
+                <!-- For image43.jpeg (Equipment Supplier Flyer) -->
+                <div class="space-y-4 bg-brand-black p-4 rounded-xl border border-gray-700">
+                    <div class="relative group overflow-hidden rounded-lg shadow-xl w-full">
+                        <img src="image43.jpeg" alt="All India Taekwondo Equipment Supplier & Distributor"
+                            oncontextmenu="return false;" draggable="false"
+                            class="w-full h-auto object-cover pointer-events-none select-none">
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-red uppercase text-center mt-4">Taekwondo Gear & Equipment
+                    </h3>
+                    <p class="text-gray-400 text-sm text-center">All-India wholesale and retail supplier of premium
+                        Doboks, protective gear, pads, and belts. Available for individual students and academies with
+                        pan-India delivery.</p>
                 </div>
             </div>
 
             <div class="text-center">
                 <p class="text-gray-300 text-lg leading-relaxed max-w-3xl mx-auto">
-                    Under the expert guidance of <strong>Grand Master Radhey Shyam Gautam</strong>, Red Dragon Taekwondo Academy is dedicated to fostering physical and mental strength.
+                    Under the expert guidance of <strong>Grand Master Radhey Shyam Gautam</strong>, Red Dragon Taekwondo
+                    Academy is dedicated to fostering physical and mental strength.
                 </p>
             </div>
         </div>
@@ -179,29 +250,45 @@
     <section id="discover" class="py-20 bg-brand-black">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Discover Taekwondo</h2>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Discover Taekwondo
+                </h2>
                 <div class="w-24 h-1 bg-brand-red mx-auto mb-6"></div>
-                <p class="text-gray-400 max-w-2xl mx-auto">Explore the principles, rules, history, and incredible benefits that make Taekwondo a way of life.</p>
+                <p class="text-gray-400 max-w-2xl mx-auto">Explore the principles, rules, history, and incredible
+                    benefits that make Taekwondo a way of life.</p>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image31.jpeg" alt="Belt Test Rules" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image31.jpeg" alt="Belt Test Rules" oncontextmenu="return false;" draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image32.jpeg" alt="Benefits of Taekwondo" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image32.jpeg" alt="Benefits of Taekwondo" oncontextmenu="return false;" draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image33.jpeg" alt="Why Children Practice Taekwondo" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image33.jpeg" alt="Why Children Practice Taekwondo" oncontextmenu="return false;"
+                        draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image34.jpeg" alt="Taekwondo Teaches Life" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image34.jpeg" alt="Taekwondo Teaches Life" oncontextmenu="return false;" draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image35.jpeg" alt="The Beginnings of Taekwondo" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image35.jpeg" alt="The Beginnings of Taekwondo" oncontextmenu="return false;"
+                        draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
-                <div class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
-                    <img src="image36.jpeg" alt="Taekwondo Hindi Info" oncontextmenu="return false;" draggable="false" class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
+                <div
+                    class="rounded-xl overflow-hidden bg-brand-gray border border-gray-800 p-2 flex justify-center items-center h-full">
+                    <img src="image36.jpeg" alt="Taekwondo Hindi Info" oncontextmenu="return false;" draggable="false"
+                        class="max-w-full max-h-[500px] object-contain pointer-events-none select-none">
                 </div>
             </div>
         </div>
@@ -211,39 +298,50 @@
     <section id="gallery" class="py-20 bg-brand-gray border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Academy Gallery</h2>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Academy Gallery
+                </h2>
                 <div class="w-24 h-1 bg-brand-red mx-auto mb-6"></div>
-                <p class="text-gray-400 max-w-2xl mx-auto">Glimpses of our training sessions, belt ceremonies, and the vibrant Dragon Family.</p>
+                <p class="text-gray-400 max-w-2xl mx-auto">Glimpses of our training sessions, belt ceremonies, and the
+                    vibrant Dragon Family.</p>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Using image6 to image10 -->
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image6.jpeg" alt="Belt Ceremony 1" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image6.jpeg" alt="Belt Ceremony 1" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image7.jpeg" alt="Belt Ceremony 2" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image7.jpeg" alt="Belt Ceremony 2" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image8.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image8.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image9.jpeg" alt="Team Photo" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image9.jpeg" alt="Team Photo" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80 lg:col-span-2">
-                    <img src="image10.jpeg" alt="Certificate Distribution" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image10.jpeg" alt="Certificate Distribution" oncontextmenu="return false;"
+                        draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image37.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
-                </div>
-                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image40.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image37.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80">
-                    <img src="image38.jpeg" alt="Team Photo" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image40.jpeg" alt="Belt Ceremony 3" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
+                </div>
+                <div class="overflow-hidden rounded-lg bg-black relative h-80">
+                    <img src="image38.jpeg" alt="Team Photo" oncontextmenu="return false;" draggable="false"
+                        class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
                 <div class="overflow-hidden rounded-lg bg-black relative h-80 lg:col-span-3">
-                    <img src="image39.jpeg" alt="Certificate Distribution" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
+                    <img src="image39.jpeg" alt="Certificate Distribution" oncontextmenu="return false;"
+                        draggable="false" class="w-full h-full object-cover pointer-events-none select-none">
                 </div>
             </div>
         </div>
@@ -253,88 +351,121 @@
     <section id="videos" class="py-20 bg-brand-black border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Official YouTube Channel</h2>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-red uppercase mb-4">Official YouTube
+                    Channel</h2>
                 <div class="w-24 h-1 bg-brand-red mx-auto mb-6"></div>
-                <p class="text-gray-400 max-w-2xl mx-auto">Watch our students in action, learn techniques, and stay updated with Grand Master R.S. Gautam.</p>
+                <p class="text-gray-400 max-w-2xl mx-auto">Watch our students in action, learn techniques, and stay
+                    updated with Grand Master R.S. Gautam.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Video 1 -->
-                <a href="https://www.youtube.com/watch?v=VmombaUHmjc" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/watch?v=VmombaUHmjc" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image11.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image11.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;"
+                            draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
                         <h3 class="text-white font-bold truncate">Red Dragon Taekwondo Academy Video</h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
 
                 <!-- Video 2 -->
-                <a href="https://www.youtube.com/@tkd_rsg_786" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/@tkd_rsg_786" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image12.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image12.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;"
+                            draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
                         <h3 class="text-white font-bold truncate">Explore More Videos</h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
 
                 <!-- Video 3 -->
-                <a href="https://www.youtube.com/@tkd_rsg_786" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/@tkd_rsg_786" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image1.jpeg" alt="Channel Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image1.jpeg" alt="Channel Placeholder" oncontextmenu="return false;" draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
                         <h3 class="text-white font-bold truncate">Self Defense Tutorials & Highlights</h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
 
                 <!-- Video 4 -->
-                <a href="https://www.youtube.com/watch?v=0-YH1nT97FQ" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/watch?v=0-YH1nT97FQ" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image13.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image13.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;"
+                            draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
                         <h3 class="text-white font-bold truncate">ASISC UP & UK 2022 Taekwondo Championship</h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
 
                 <!-- Video 5 -->
-                <a href="https://www.youtube.com/watch?v=xn29lqUNaY8" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/watch?v=xn29lqUNaY8" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image14.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image14.jpeg" alt="Channel Logo Placeholder" oncontextmenu="return false;"
+                            draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
                         <h3 class="text-white font-bold truncate">Taekwondo demonstration in Siddhant World School</h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
 
                 <!-- Video 6 -->
-                <a href="https://www.youtube.com/watch?v=mYnwipV8Zv0" target="_blank" class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
+                <a href="https://www.youtube.com/watch?v=mYnwipV8Zv0" target="_blank"
+                    class="video-card relative block group rounded-xl overflow-hidden shadow-lg border border-gray-700 bg-brand-gray aspect-video">
                     <div class="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none">
-                        <img src="image15.jpeg" alt="Channel Placeholder" oncontextmenu="return false;" draggable="false" class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
+                        <img src="image15.jpeg" alt="Channel Placeholder" oncontextmenu="return false;"
+                            draggable="false"
+                            class="w-full h-full object-cover opacity-40 group-hover:opacity-20 transition-opacity duration-300 select-none">
                     </div>
-                    <i class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
-                        <h3 class="text-white font-bold truncate">Taekwondo Championship in Mount Carmel Girls College</h3>
+                    <i
+                        class="play-btn fab fa-youtube absolute top-1/2 left-1/2 text-5xl text-white z-10 drop-shadow-lg pointer-events-none"></i>
+                    <div
+                        class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black to-transparent p-4 z-20 pointer-events-none">
+                        <h3 class="text-white font-bold truncate">Taekwondo Championship in Mount Carmel Girls College
+                        </h3>
                         <p class="text-brand-red text-sm font-semibold mt-1">Watch on YouTube</p>
                     </div>
                 </a>
             </div>
-            
+
             <!-- Subscribe Button -->
             <div class="text-center mt-12 flex justify-center">
-                 <a href="https://www.youtube.com/@tkd_rsg_786?sub_confirmation=1" target="_blank" class="px-8 py-4 bg-brand-red text-white font-bold rounded shadow-[0_0_20px_rgba(211,17,24,0.6)] hover:bg-red-700 hover:scale-105 transition-transform duration-300 uppercase text-lg inline-flex items-center gap-3">
+                <a href="https://www.youtube.com/@tkd_rsg_786?sub_confirmation=1" target="_blank"
+                    class="px-8 py-4 bg-brand-red text-white font-bold rounded shadow-[0_0_20px_rgba(211,17,24,0.6)] hover:bg-red-700 hover:scale-105 transition-transform duration-300 uppercase text-lg inline-flex items-center gap-3">
                     <i class="fab fa-youtube text-3xl"></i>
                     Subscribe to Our Channel
                 </a>
@@ -344,41 +475,62 @@
 
     <!-- Footer & Contact -->
     <footer id="contact" class="bg-brand-gray border-t-4 border-brand-red pt-16 pb-8 relative overflow-hidden">
-        <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none w-1/2 h-full bg-[url('logo.png')] bg-no-repeat bg-right-bottom bg-contain"></div>
+        <div
+            class="absolute right-0 bottom-0 opacity-5 pointer-events-none w-1/2 h-full bg-[url('logo.png')] bg-no-repeat bg-right-bottom bg-contain">
+        </div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
-                
+
                 <!-- Brand Col -->
                 <div>
                     <div class="flex items-center space-x-3 mb-6">
-                        <img src="logo.png" alt="Logo" oncontextmenu="return false;" draggable="false" class="h-16 w-16 bg-white rounded-full p-1 pointer-events-none select-none">
-                        <span class="font-heading font-bold text-xl text-white uppercase">   Red Dragon <span class="text-brand-red">Taekwondo</span> Academy</span>
-                         
+                        <img src="logo.png" alt="Logo" oncontextmenu="return false;" draggable="false"
+                            class="h-16 w-16 bg-white rounded-full p-1 pointer-events-none select-none">
+                        <span class="font-heading font-bold text-xl text-white uppercase"> Red Dragon <span
+                                class="text-brand-red">Taekwondo</span> Academy</span>
+
                     </div>
-                    <p class="text-gray-400 mb-6">Empowering minds and strengthening bodies through the discipline of Taekwondo and Yoga. Join the Dragon family today.</p>
+                    <p class="text-gray-400 mb-6">Empowering minds and strengthening bodies through the discipline of
+                        Taekwondo and Yoga. Join the Dragon family today.</p>
                     <div class="flex space-x-4">
-                        <a href="https://www.facebook.com/share/1JF9Fo1ejg/" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://whatsapp.com/channel/0029Vb93AyPCHDyp01BUhC2E" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.youtube.com/@tkd_rsg_786" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.facebook.com/share/1JF9Fo1ejg/"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://whatsapp.com/channel/0029Vb93AyPCHDyp01BUhC2E"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.youtube.com/@tkd_rsg_786"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brand-red transition-colors"><i
+                                class="fab fa-youtube"></i></a>
                     </div>
                 </div>
 
                 <!-- Quick Links -->
                 <div>
-                    <h4 class="text-xl font-heading font-bold text-white uppercase mb-6 border-b-2 border-brand-red inline-block pb-1">Quick Links</h4>
+                    <h4
+                        class="text-xl font-heading font-bold text-white uppercase mb-6 border-b-2 border-brand-red inline-block pb-1">
+                        Quick Links</h4>
                     <ul class="space-y-3">
-                        <li><a href="#home" class="text-gray-400 hover:text-brand-red transition-colors"><i class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Home</a></li>
-                        <li><a href="#programs" class="text-gray-400 hover:text-brand-red transition-colors"><i class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Programs</a></li>
-                        <li><a href="#discover" class="text-gray-400 hover:text-brand-red transition-colors"><i class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Discover Taekwondo</a></li>
-                        <li><a href="#gallery" class="text-gray-400 hover:text-brand-red transition-colors"><i class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Gallery</a></li>
-                        <li><a href="#videos" class="text-gray-400 hover:text-brand-red transition-colors"><i class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Videos</a></li>
+                        <li><a href="#home" class="text-gray-400 hover:text-brand-red transition-colors"><i
+                                    class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Home</a></li>
+                        <li><a href="#programs" class="text-gray-400 hover:text-brand-red transition-colors"><i
+                                    class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Programs</a></li>
+                        <li><a href="#discover" class="text-gray-400 hover:text-brand-red transition-colors"><i
+                                    class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Discover Taekwondo</a>
+                        </li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-brand-red transition-colors"><i
+                                    class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Gallery</a></li>
+                        <li><a href="#videos" class="text-gray-400 hover:text-brand-red transition-colors"><i
+                                    class="fas fa-chevron-right text-xs mr-2 text-brand-red"></i> Videos</a></li>
                     </ul>
                 </div>
 
                 <!-- Contact Info -->
                 <div>
-                    <h4 class="text-xl font-heading font-bold text-white uppercase mb-6 border-b-2 border-brand-red inline-block pb-1">Dojang (Training Centers)</h4>
+                    <h4
+                        class="text-xl font-heading font-bold text-white uppercase mb-6 border-b-2 border-brand-red inline-block pb-1">
+                        Dojang (Training Centers)</h4>
                     <ul class="space-y-4">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt text-brand-red mt-1 mr-3 text-lg w-5 text-center"></i>
@@ -399,7 +551,8 @@
 
             <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
                 <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">
-                    &copy; 2026 Red Dragon Taekwondo Academy. All rights reserved. <br class="md:hidden">Affiliated to Taekwondo Federation of India, U.P. Taekwondo Association.
+                    &copy; 2026 Red Dragon Taekwondo Academy. All rights reserved. <br class="md:hidden">Affiliated to
+                    Taekwondo Federation of India, U.P. Taekwondo Association.
                 </p>
                 <div class="text-brand-red font-heading font-bold text-sm tracking-widest uppercase">
                     Discipline Today • Champion Tomorrow
@@ -450,4 +603,5 @@
         });
     </script>
 </body>
+
 </html>
